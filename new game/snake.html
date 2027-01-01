@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+        <h1>🐍 SNAKE ARENA</h1>
+        <p class="subtitle">NEON ARCADE EXPERIENCE</p>
+
+        <div class="stats">
+            <div>SCORE <span id="score">0</span></div>
+            <div>BEST <span id="best">0</span></div>
+        </div>
+
+        <div class="settings">
+            <select id="difficulty">
+                <option value="150">Easy</option>
+                <option value="100" selected>Medium</option>
+                <option value="65">Hard</option>
+            </select>
+        </div>
+
+        <div class="board-wrapper">
+            <canvas id="game" width="400" height="400"></canvas>
+            <div id="overlay">
+                <h2 id="message">READY?</h2>
+                <button id="startBtn">START GAME</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="up">▲</button>
+            <div>
+                <button id="left">◀</button>
+                <button id="down">▼</button>
+                <button id="right">▶</button>
+            </div>
+        </div>
+
+        <button id="pauseBtn">PAUSE GAME</button>
+
+        <p class="instructions">
+            Use Arrow Keys or WASD to move.<br>
+            Press SPACE to pause.
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

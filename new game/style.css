@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle, #10231d, #050a09 70%);
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    text-align: center;
+    width: 95%;
+    max-width: 500px;
+    padding: 25px;
+}
+
+h1 {
+    color: #39ff88;
+    font-size: 35px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px #39ff88;
+}
+
+.subtitle {
+    color: #8aab9a;
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin: 10px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    font-weight: bold;
+    color: #39ff88;
+}
+
+.stats span {
+    display: block;
+    font-size: 25px;
+    margin-top: 5px;
+    color: white;
+}
+
+select {
+    padding: 9px 20px;
+    background: #10231d;
+    color: white;
+    border: 1px solid #39ff88;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.board-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    background: #07120f;
+    border: 2px solid #39ff88;
+    border-radius: 12px;
+    box-shadow: 0 0 25px #39ff8855;
+}
+
+#overlay {
+    position: absolute;
+    inset: 0;
+    background: #000b;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 12px;
+}
+
+#overlay.hidden {
+    display: none;
+}
+
+button {
+    padding: 12px 22px;
+    background: #39ff88;
+    color: #05130b;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: white;
+    box-shadow: 0 0 15px #39ff88;
+    transform: scale(1.05);
+}
+
+.controls {
+    margin: 20px 0;
+}
+
+.controls button {
+    margin: 4px;
+    min-width: 55px;
+    font-size: 18px;
+}
+
+#pauseBtn {
+    background: #f5b942;
+}
+
+.instructions {
+    margin-top: 20px;
+    color: #8aab9a;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+@media (max-width: 450px) {
+    .game-container {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+}
